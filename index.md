@@ -3,6 +3,7 @@ title: Privacybeleid Seasonly
 ---
 
 <!-- Kopie van PRIVACY.md (Seasonly-iOS) voor de publieke repo ricardo0h/seasonly-privacy. Bij wijzigingen alle drie bijwerken: PRIVACY.md, PrivacyView.swift, deze index.md. -->
+
 # Privacybeleid Seasonly
 
 *Laatst bijgewerkt: 30 november 2026*
