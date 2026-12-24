@@ -32,11 +32,11 @@ Dit wordt op je iPhone bewaard. Er zijn geen accounts en er is geen synchronisat
 
 ## Spoonacular
 
-Een deel van de recepten komt van Spoonacular. Onze server stuurt je filters, zoektermen en de nummers van bewaarde Spoonacular-recepten door, maar niet je IP-adres of iets anders over jou. Receptfoto's laad je wel rechtstreeks van Spoonacular, en een Spoonacular-recept opent op de website van de bron. Daarvoor geldt hun eigen privacybeleid.
+Een deel van de recepten komt van Spoonacular. Onze server stuurt je filters, zoektermen, het ingrediënt dat je kiest en de nummers van bewaarde Spoonacular-recepten door, maar niet je IP-adres of iets anders over jou. Receptfoto's laad je wel rechtstreeks van Spoonacular; die server ziet dan je IP-adres en kan cookies gebruiken. Een Spoonacular-recept opent op de website van de bron. Daarvoor geldt hun eigen privacybeleid.
 
 ## Geïmporteerde recepten
 
-Importeer je een recept via een link, dan haalt je iPhone de pagina rechtstreeks bij die site op, zoals een browser. Die site ziet dan je IP-adres; cookies of inloggegevens gaan niet mee. De foto van een geïmporteerd recept laad je ook rechtstreeks, van die site of van de beeldserver die de site opgeeft. Die server ziet ook je IP-adres en kan daarbij wel cookies gebruiken. We bewaren het recept en de link alleen op je toestel; alleen de ingrediëntregels gaan naar onze server. Daarvoor geldt het privacybeleid van die site.
+Importeer je een recept via een link, dan haalt je iPhone de pagina rechtstreeks bij die site op, zoals een browser. Die site ziet dan je IP-adres; cookies of inloggegevens gaan niet mee. De foto van een geïmporteerd recept laad je ook rechtstreeks, van die site of van de beeldserver die de site opgeeft. Die server ziet ook je IP-adres en kan daarbij wel cookies gebruiken. Voor de pagina en de foto geldt het privacybeleid van die site of beeldserver. We bewaren het recept en de link niet op onze server; alleen de ingrediëntregels gaan daarheen.
 
 ## Wat we níet doen
 
