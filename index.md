@@ -6,7 +6,7 @@ title: Privacybeleid Seasonly
 
 # Privacybeleid Seasonly
 
-*Laatst bijgewerkt: 29 december 2026*
+*Laatst bijgewerkt: 2 januari 2027*
 
 Seasonly laat zien welke Nederlandse groenten en fruit in seizoen zijn, met bijpassende recepten. Hieronder staat eerlijk wat er met je gegevens gebeurt: zo min mogelijk.
 
@@ -20,16 +20,17 @@ Seasonly laat zien welke Nederlandse groenten en fruit in seizoen zijn, met bijp
 - **Je boodschappenlijst**
 - **Recepten die je kookte**, met de datum en of je ze vaker wilt maken
 - **De recepten die deze week op Home staan** en die je daar wegwisselde
+- **Voor hoeveel personen je kookt**: je standaardaantal en het aantal dat je bij een recept kiest
 - **Je keuze voor de wekelijkse melding**
 - **Of je de introductie en het nieuws al zag**
 - **Een tijdelijke cache** met foto's en opgehaalde recepten
 
-Dit wordt op je iPhone bewaard. Er zijn geen accounts en er is geen synchronisatie. Verwijder je de app, dan is het van je iPhone verdwenen; in een reservekopie van je iPhone kan het nog staan. De wekelijkse melding wordt op je iPhone ingepland, niet door onze server. Je dieetvoorkeur en intoleranties gaan wel als filter mee naar onze server, zie hieronder.
+Dit wordt op je iPhone bewaard. Er zijn geen accounts en er is geen synchronisatie. Verwijder je de app, dan is het van je iPhone verdwenen; in een reservekopie van je iPhone kan het nog staan. De wekelijkse melding en het alarm of de melding van een kooktimer worden op je iPhone ingepland, niet door onze server. Je dieetvoorkeur en intoleranties gaan wel als filter mee naar onze server, zie hieronder.
 
 ## Op onze server
 
 - De app haalt seizoens- en receptdata op bij onze eigen server. Je dieetvoorkeur, intoleranties, zoektermen en het ingrediënt dat je kiest gaan daarbij mee.
-- Om de seizoensscore van je bewaarde recepten bij te werken, stuurt de app de nummers van die recepten naar de server.
+- Om de seizoensscore en de inhoud van je bewaarde recepten bij te werken, stuurt de app de nummers van die recepten naar de server.
 - Van een recept dat je importeert, typt of uit een bestand laadt, stuurt de app alleen de ingrediëntregels, om de seizoensscore te berekenen en later bij te werken. De titel, de bereiding, de link en de pagina gaan niet naar de server.
 - Om de app snel te houden, bewaart de server receptresultaten, zoektermen en de gekozen filters in een cache, zonder einddatum. Die cache is niet gekoppeld aan jou of je toestel.
 - De server houdt technische logs bij, waaronder je IP-adres, zoekopdracht, filters en de nummers van opgevraagde recepten, om misbruik te weren en fouten op te sporen. We gebruiken ze niet om je te volgen of te profileren.
